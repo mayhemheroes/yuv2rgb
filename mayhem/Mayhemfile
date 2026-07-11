@@ -1,0 +1,9 @@
+project: yuv2rgb
+target: rgb2yuv
+
+cmds:
+  - cmd: /mayhem/build/test_yuv_rgb rgb2yuv @@ /tmp/out
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/rgb2yuv/testsuite
